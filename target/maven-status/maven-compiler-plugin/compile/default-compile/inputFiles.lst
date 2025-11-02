@@ -1,0 +1,15 @@
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/ai/AIService.java
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/controller/AIController.java
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/repository/AnaliseRepository.java
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/controller/admin/AdminController.java
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/model/Analise.java
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/model/Usuario.java
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/controller/auth/AuthController.java
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/repository/PartidaRepository.java
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/config/SecurityConfig.java
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/OddsAnalyzerApplication.java
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/model/Partida.java
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/service/SportsDataService.java
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/controller/PartidaController.java
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/service/OddsApiService.java
+/home/eduardo-pinheiro/Documents/odds_analyzer_project/odds_analyzer_backend/src/main/java/com/manus/oddsanalyzer/repository/UsuarioRepository.java
